@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-ghibli/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-ghibli/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-ghibli/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,9 +14,9 @@
 <br/><br/><br/>
 
 ## Link
-- Live Site: https://dkssud-dus.github.io/webRedesign-StudioGhibli/index_en.html
-- Project Brief (Figma Slide): https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ/-webRedesign--Studio-Ghibli--Project-Brief-?node-id=3-42&t=gu3YHL2VDh45GbFW-1
-- Design Mockup (Figma): https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/-webRedesign--Studio-Ghibli--Design-Brief-?node-id=2-2&t=sbWh2y9R0rBIrtvo-1
+- Live Site: https://annyeongee.github.io/project-ghibli/index_en.html
+- Project Brief (Figma Slide): https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ
+- Design Mockup (Figma): https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -220,7 +220,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/webRedesign-StudioGhibli/index_en.html)
+### [Main Page](https://annyeongee.github.io/project-ghibli/index_en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -397,7 +397,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Company Information](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibli-data-en.html)
+### [Sub Page: Company Information](https://annyeongee.github.io/project-ghibli/pages_en/ghibli-data-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -428,7 +428,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Studio Ghibli News](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibli-news-en.html)
+### [Sub Page: Studio Ghibli News](https://annyeongee.github.io/project-ghibli/pages_en/ghibli-news-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -461,7 +461,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Ghibli Events](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibi-event-en.html)
+### [Sub Page: Ghibli Events](https://annyeongee.github.io/project-ghibli/pages_en/ghibi-event-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -503,7 +503,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Studio Ghibli Explore the Works](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/movie-list-en.html)
+### [Sub Page: Studio Ghibli Explore the Works](https://annyeongee.github.io/project-ghibli/pages_en/movie-list-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -535,7 +535,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: The Boy and the Heron (How Do You Live?)](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/movie27-en.html)
+### [Sub Page: The Boy and the Heron (How Do You Live?)](https://annyeongee.github.io/project-ghibli/pages_en/movie27-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -582,7 +582,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Ghibli in Reality](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/total-ghibli-en.html)
+### [Sub Page: Ghibli in Reality](https://annyeongee.github.io/project-ghibli/pages_en/total-ghibli-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -604,7 +604,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Ghibli Park](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibli-park-en.html)
+### [Sub Page: Ghibli Park](https://annyeongee.github.io/project-ghibli/pages_en/ghibli-park-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -628,7 +628,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Ghibli Museum](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibli-museum-en.html)
+### [Sub Page: Ghibli Museum](https://annyeongee.github.io/project-ghibli/pages_en/ghibli-museum-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -652,7 +652,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 
 <br/>
 
-### [Sub Page: Q&A](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_en/ghibli-QnA-en.html)
+### [Sub Page: Q&A](https://annyeongee.github.io/project-ghibli/pages_en/ghibli-QnA-en.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -707,7 +707,7 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 

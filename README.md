@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webRedesign-StudioGhibli/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-ghibli/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-ghibli/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-ghibli/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,9 +14,9 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://dkssud-dus.github.io/webRedesign-StudioGhibli/
-- 기획서 (Figma Slide): https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ/-webRedesign--Studio-Ghibli--Project-Brief-?node-id=3-42&t=gu3YHL2VDh45GbFW-1
-- 디자인 시안 (Figma): https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/-webRedesign--Studio-Ghibli--Design-Brief-?node-id=2-2&t=sbWh2y9R0rBIrtvo-1
+- 바로가기 (Web-site): https://annyeongee.github.io/project-ghibli/
+- 기획서 (Figma Slide): https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ
+- 디자인 시안 (Figma): https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -220,7 +220,7 @@
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/webRedesign-StudioGhibli/)
+### [Main Page](https://annyeongee.github.io/project-ghibli/)
 
 <details>
   <summary>Click to expand</summary>
@@ -397,7 +397,7 @@
 
 <br/>
 
-### [Sub Page: 회사 정보](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibli-data.html)
+### [Sub Page: 회사 정보](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-data.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -428,7 +428,7 @@
 
 <br/>
 
-### [Sub Page: 지브리 소식](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibli-news.html)
+### [Sub Page: 지브리 소식](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-news.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -461,7 +461,7 @@
 
 <br/>
 
-### [Sub Page: 지브리 이벤트](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibi-event.html)
+### [Sub Page: 지브리 이벤트](https://annyeongee.github.io/project-ghibli/pages_kr/ghibi-event.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -503,7 +503,7 @@
 
 <br/>
 
-### [Sub Page: 스튜디오 지브리 작품 둘러보기](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/movie-list.html)
+### [Sub Page: 스튜디오 지브리 작품 둘러보기](https://annyeongee.github.io/project-ghibli/pages_kr/movie-list.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -535,7 +535,7 @@
 
 <br/>
 
-### [Sub Page: 그대들은 어떻게 살 것인가](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/movie27.html)
+### [Sub Page: 그대들은 어떻게 살 것인가](https://annyeongee.github.io/project-ghibli/pages_kr/movie27.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -582,7 +582,7 @@
 
 <br/>
 
-### [Sub Page: 현실 속 지브리](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/total-ghibli.html)
+### [Sub Page: 현실 속 지브리](https://annyeongee.github.io/project-ghibli/pages_kr/total-ghibli.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -604,7 +604,7 @@
 
 <br/>
 
-### [Sub Page: 지브리 파크](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibli-park.html)
+### [Sub Page: 지브리 파크](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-park.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -628,7 +628,7 @@
 
 <br/>
 
-### [Sub Page: 지브리 뮤지엄](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibli-museum.html)
+### [Sub Page: 지브리 뮤지엄](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-museum.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -652,7 +652,7 @@
 
 <br/>
 
-### [Sub Page: Q&A](https://dkssud-dus.github.io/webRedesign-StudioGhibli/pages_kr/ghibli-QnA.html)
+### [Sub Page: Q&A](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-QnA.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -707,7 +707,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
